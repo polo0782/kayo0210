@@ -3,8 +3,8 @@
   "start_cell": "A1",
   "schedule": {
     "start_date": "2026-12-04",
-    "start_hour": 16,
-    "start_minute": 0,
+    "start_hour": 9,
+    "start_minute": 40,
     "interval": 15,
     "random_minutes": false,
     "links_enabled": false,
