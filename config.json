@@ -3,7 +3,7 @@
   "start_cell": "A1",
   "schedule": {
     "start_date": "2026-12-13",
-    "start_hour": 8,
+    "start_hour": 16,
     "start_minute": 0,
     "interval": 15,
     "random_minutes": false,
